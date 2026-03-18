@@ -1,0 +1,27 @@
+# WHITELIST — block everything, allow only essentials
+*
+
+# Python source
+!src/
+!src/**
+
+# Server script
+!scripts/
+!scripts/quality_review.py
+!scripts/extract_frame_overlays.py
+!scripts/verify_composite.py
+
+# Config files (JSON + our frame overlay) — NO subdirectories
+!config/
+!config/*.json
+!config/*.png
+
+# CGI settings endpoint
+!cgi-bin/
+!cgi-bin/**
+
+# Build/deploy files
+!requirements.txt
+!Procfile
+!railway.toml
+!favicon.ico
